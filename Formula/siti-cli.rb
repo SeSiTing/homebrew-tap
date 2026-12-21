@@ -2,28 +2,28 @@
 class SitiCli < Formula
   desc "个人命令行工具集"
   homepage "https://github.com/SeSiTing/siti-cli"
-  version "2.0.50"
+  version "2.0.51"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/SeSiTing/siti-cli/releases/download/v2.0.50/siti-cli_2.0.50_darwin_arm64.tar.gz"
-      sha256 "cf874d6ba4f8844599ee073129d97585569554d2323248970191f5f83fd4007a"
+      url "https://github.com/SeSiTing/siti-cli/releases/download/v2.0.51/siti-cli_2.0.51_darwin_arm64.tar.gz"
+      sha256 "8bb9e9bbf16bb420ce7e01d5042f505600203c9c34b9a882209a2aaefa1b8e9d"
     end
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/SeSiTing/siti-cli/releases/download/v2.0.50/siti-cli_2.0.50_darwin_amd64.tar.gz"
-      sha256 "44eb7ab0f8a9757942fa0ee3680832a61daf0f326369a515099d62ca85f65da6"
+      url "https://github.com/SeSiTing/siti-cli/releases/download/v2.0.51/siti-cli_2.0.51_darwin_amd64.tar.gz"
+      sha256 "42668691b45211fb1ea42fb6ec7cae92bce75a5486a8373a090d9cbe4f911cef"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/SeSiTing/siti-cli/releases/download/v2.0.50/siti-cli_2.0.50_linux_arm64.tar.gz"
-      sha256 "697e9d47b4d2cd431ea923432cfac26bfef53062c101c2c7212a9ca45ea06641"
+      url "https://github.com/SeSiTing/siti-cli/releases/download/v2.0.51/siti-cli_2.0.51_linux_arm64.tar.gz"
+      sha256 "a50a2854a4bc132bc383e1b02c793d1412b3936d47a49ebd2e26318b81b21684"
     end
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/SeSiTing/siti-cli/releases/download/v2.0.50/siti-cli_2.0.50_linux_amd64.tar.gz"
-      sha256 "cb6ed416d475c89929d336fa4f3504d66fec0a6cd065cb1e6adc2e8ba32a8cb7"
+      url "https://github.com/SeSiTing/siti-cli/releases/download/v2.0.51/siti-cli_2.0.51_linux_amd64.tar.gz"
+      sha256 "4a661935f61d890cce7a0ade4943b87eabfde1bc4fdd064e2bf54ed43d4ac1e4"
     end
   end
 
